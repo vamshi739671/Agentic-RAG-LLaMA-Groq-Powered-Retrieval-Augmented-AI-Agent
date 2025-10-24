@@ -1,0 +1,67 @@
+MIT License
+
+Copyright (c) 2025 VAMSHI  YALAGANDHULA
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Third-Party Licenses
+
+This project uses the following third-party libraries and services:
+
+### LangChain and Related Packages
+- langchain: Apache License 2.0
+- langchain-groq: Apache License 2.0
+- langchain-community: Apache License 2.0
+- langchain-huggingface: Apache License 2.0
+
+### Data Science Libraries
+- pandas: BSD License
+- numpy: BSD License
+- matplotlib: PSF License
+- seaborn: BSD License
+- plotly: MIT License
+- scikit-learn: BSD License
+
+### Document Processing
+- pypdf: BSD License
+- chromadb: Apache License 2.0
+- beautifulsoup4: MIT License
+
+### External Services
+- GROQ API: Subject to GROQ Terms of Service
+- Hugging Face Models: Subject to Hugging Face Terms of Service
+
+## Usage Guidelines
+
+1. **Educational Use**: This project is designed for educational and research purposes
+2. **API Keys**: Users must obtain their own GROQ API keys and comply with GROQ's terms of service
+3. **Data**: Users are responsible for ensuring they have rights to any budget documents they analyze
+4. **Attribution**: When using this code, please provide appropriate attribution
+
+## Disclaimer
+
+This software is provided for educational purposes only. The authors are not responsible for:
+- Any financial or policy decisions made based on the analysis results
+- Accuracy of budget analysis or economic predictions
+- Compliance with local regulations or data protection laws
+- Any damages arising from the use of this software
+
+Users should verify all analysis results independently and consult with qualified professionals for important decisions.
